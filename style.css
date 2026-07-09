@@ -44,7 +44,7 @@ header {
 
 /* Logo */
 
-.logo {
+.logo .logo-link{
     width: 250px;
     height: 150px;
     display: flex;
